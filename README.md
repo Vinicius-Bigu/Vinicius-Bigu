@@ -1,4 +1,4 @@
-# Olá, mundo! 👋 Bem-vindo ao meu perfil!
+# 👋 Bem-vindo ao meu perfil!
 
 Sou um desenvolvedor em formação, apaixonado por tecnologia e focado em construir soluções criativas. Comecei recentemente minha jornada na programação e estou evoluindo todos os dias! 🚀
 
